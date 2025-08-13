@@ -1,3 +1,4 @@
+print("ATM Machine")
 from datetime import datetime
 balance=10000
 pin=1234
@@ -48,6 +49,7 @@ while True:
                 print(datetime)
                 date = datetime.strftime("%d/%m/%Y")
                 time = datetime.strftime("%I:%M:%S%p")
+                print("hai")
             
                 print(f'''
                      Canara ATM
